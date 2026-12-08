@@ -3,7 +3,7 @@ return {
         'hsanson/vim-android',
         ft = { "java", "kotlin", "xml" },
         config = function()
-            vim.g.android_sdk_path = "/opt/android_sdk/platforms/android-33"
+            vim.g.android_sdk_path = "~/Android/Sdk/platforms/android-35/"
         end,
     },
 }
